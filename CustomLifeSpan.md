@@ -2,7 +2,7 @@
 A comp that will destroy its parent when the lifespan tick number has been reached. If the parent is a pawn from the colony, it will erase all negative thoughts that his death could have triggered for his relations. When the pawn dies its body will dissappear, will spawn meat, things, motes and filth. 
 
 # How to instanciate
-In your parent definition, find the comps tag and the properties:
+In your parent definition, find the comps tag and add the properties you like:
 
 ```
 <comps>
