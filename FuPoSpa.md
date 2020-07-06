@@ -7,16 +7,16 @@ A comp that copies the vanilla CompSpawner, but checks if the building requires 
 In your parent definition, find the comps tag and add the properties you like:
 
 ```
-    <comps>
+<comps>
       <li Class="FuPoSpa.CompProperties_FuelPoweredSpawner">
-        <thingToSpawn>RawPotato</thingToSpawn>
-        <requiresFuel>true</requiresFuel>
-        <!--<requiresFuel>false</requiresFuel>-->
-        <spawnCount>1</spawnCount>
-        <spawnIntervalRange>2500</spawnIntervalRange>
-        <spawnMaxAdjacent>7</spawnMaxAdjacent>
-        <spawnForbidden>false</spawnForbidden>
-        <saveKeysPrefix>jelly</saveKeysPrefix>
+            <thingToSpawn>RawPotato</thingToSpawn>
+            <requiresFuel>true</requiresFuel>
+            <!--<requiresFuel>false</requiresFuel>-->
+            <spawnCount>1</spawnCount>
+            <spawnIntervalRange>2500</spawnIntervalRange>
+            <spawnMaxAdjacent>7</spawnMaxAdjacent>
+            <spawnForbidden>false</spawnForbidden>
+            <saveKeysPrefix>jelly</saveKeysPrefix>
       </li>
 </comps>
 ```
