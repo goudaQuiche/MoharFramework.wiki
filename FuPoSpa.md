@@ -11,7 +11,7 @@ In your parent definition, find the comps tag and add the properties you like:
       <li Class="FuPoSpa.CompProperties_FuelPoweredSpawner">
             <thingToSpawn>RawPotato</thingToSpawn>
             <requiresFuel>true</requiresFuel>
-            <!--<requiresFuel>false</requiresFuel>-->
+            <!--<requiresPower>false</requiresPower>-->
             <spawnCount>1</spawnCount>
             <spawnIntervalRange>2500</spawnIntervalRange>
             <spawnMaxAdjacent>7</spawnMaxAdjacent>
