@@ -7,7 +7,7 @@ This mod is a sandbox to me. The items/things/apparels/definitions it contains a
 
 So far, 7 assemblies are available:
 
-* CustomLifeSpan.dll
+* [CustomLifeSpan.dll](https://github.com/goudaQuiche/MoharHediffs/wiki/CustomLifeSpan)
 * FuPoSpa.dll
 * MoharHediffs.dll
 * OLB.dll
