@@ -3,7 +3,8 @@ A comp that will destroy its parent when the lifespan tick number has been reach
 
 #How to instanciate
 In your parent definition, find the comps tag and the properties:
-`<comps>
+`
+<comps>
       <li Class="CustomLifeSpan.CompProperties_Lifespan">
         <!--Controls meat + Thing-->
         <spawnForbidden>false</spawnForbidden>
@@ -48,4 +49,5 @@ In your parent definition, find the comps tag and the properties:
         <!--2,500= 1 hour GT-->
         <lifeSpanTicks>2500</lifeSpanTicks>
       </li>
-</comps>`
+</comps>
+`
