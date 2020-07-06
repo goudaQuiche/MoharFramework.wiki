@@ -1,3 +1,5 @@
+CLS stands for **C**ustom**L**ife**S**pan
+
 # Purpose
 A comp that will destroy its parent when the lifespan tick number has been reached. If the parent is a pawn from the colony, it will erase all negative thoughts that his death could have triggered for his relations. When the pawn dies its body will dissappear, will spawn meat, things, motes and filth. 
 
