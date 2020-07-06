@@ -13,4 +13,4 @@ So far, 7 assemblies are available:
 * [OLB.dll](https://github.com/goudaQuiche/MoharHediffs/wiki/OLB)
 * [OneHediffPerLifeStage.dll](https://github.com/goudaQuiche/MoharHediffs/wiki/OneHediffPerLifeStage)
 * [ShieldApparel.dll]()
-* [YouOwnRaceHediggGiver.dll]()
+* [YouOwnRaceHediffGiver.dll]()
