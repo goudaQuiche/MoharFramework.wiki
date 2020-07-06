@@ -11,6 +11,6 @@ So far, 7 assemblies are available:
 * [FuPoSpa.dll](https://github.com/goudaQuiche/MoharHediffs/wiki/FuPoSpa)
 * [MoharHediffs.dll]()
 * [OLB.dll](https://github.com/goudaQuiche/MoharHediffs/wiki/OLB)
-* [OneHediffPerLifeStage.dll]()
+* [OneHediffPerLifeStage.dll](https://github.com/goudaQuiche/MoharHediffs/wiki/OneHediffPerLifeStage)
 * [ShieldApparel.dll]()
 * [YouOwnRaceHediggGiver.dll]()
