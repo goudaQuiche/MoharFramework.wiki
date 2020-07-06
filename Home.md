@@ -7,10 +7,10 @@ This mod is a sandbox to me. The items/things/apparels/definitions it contains a
 
 So far, 7 assemblies are available:
 
-* [CustomLifeSpan.dll](https://github.com/goudaQuiche/MoharHediffs/wiki/CustomLifeSpan)
+* [CustomLifeSpan.dll](https://github.com/goudaQuiche/MoharHediffs/wiki/CLS)
 * [FuPoSpa.dll](https://github.com/goudaQuiche/MoharHediffs/wiki/FuPoSpa)
-* [MoharHediffs.dll]()
+* [MoharHediffs.dll](https://github.com/goudaQuiche/MoharHediffs/wiki/MoharHediffs)
 * [OLB.dll](https://github.com/goudaQuiche/MoharHediffs/wiki/OLB)
-* [OneHediffPerLifeStage.dll](https://github.com/goudaQuiche/MoharHediffs/wiki/OneHediffPerLifeStage)
-* [ShieldApparel.dll]()
-* [YouOwnRaceHediffGiver.dll]()
+* [OneHediffPerLifeStage.dll](https://github.com/goudaQuiche/MoharHediffs/wiki/OHPLS)
+* [ShieldApparel.dll](https://github.com/goudaQuiche/MoharHediffs/wiki/ShieldApparel)
+* [YouOwnRaceHediffGiver.dll](https://github.com/goudaQuiche/MoharHediffs/wiki/YORHG)
