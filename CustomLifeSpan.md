@@ -4,7 +4,7 @@ A comp that will destroy its parent when the lifespan tick number has been reach
 # How to instanciate
 In your parent definition, find the comps tag and the properties:
 
-`
+```
 <comps>
       <li Class="CustomLifeSpan.CompProperties_Lifespan">
         <!--Controls meat + Thing-->
@@ -51,4 +51,4 @@ In your parent definition, find the comps tag and the properties:
         <lifeSpanTicks>2500</lifeSpanTicks>
       </li>
 </comps>
-`
+```
