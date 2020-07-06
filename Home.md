@@ -1,0 +1,16 @@
+Welcome to the MoharHediffs wiki!
+
+![MoHaR hediffs steam](https://steamuserimages-a.akamaihd.net/ugc/1021696642365399037/635C8E464670D1DAEFC64B1B865F8E21DCAD480C/)
+
+Disclaimer:
+This mod is a sandbox to me. The items/things/apparels/definitions it contains are not meant to be balanced for a regular gameplay. They are meant to test things out. Dont forget to desactivate the mod if you want to play a game, or weird/infuriating things could happen.
+
+So far, 7 assemblies are available:
+
+* CustomLifeSpan.dll
+* FuPoSpa.dll
+* MoharHediffs.dll
+* OLB.dll
+* OneHediffPerLifeStage.dll
+* ShieldApparel.dll
+* YouOwnRaceHediggGiver.dll
