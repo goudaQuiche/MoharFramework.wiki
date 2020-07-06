@@ -9,14 +9,14 @@ In your parent definition, find the comps tag and the properties:
         <!--Controls meat + Thing-->
         <spawnForbidden>false</spawnForbidden>
         
-        <!--■MEAT■-->
+        <!--MEAT-->
         <spawnMeat>true</spawnMeat>
         <relativeMeatAmount>false</relativeMeatAmount>
         <fixedMeatAmount>1</fixedMeatAmount>
         <meatPilesIntRange>1</meatPilesIntRange>
         <meatRadius>3</meatRadius>
         
-        <!--■THING■-->
+        <!--THING-->
         <spawnThing>true</spawnThing>
         <thingToSpawn>RawPotato</thingToSpawn>
         <relativeThingAmount>true</relativeThingAmount>
@@ -29,7 +29,7 @@ In your parent definition, find the comps tag and the properties:
         <inheritFaction>false</inheritFaction>
         <tryToUnstack>true</tryToUnstack>
         
-        <!--■FILTH■-->
+        <!--FILTH-->
         <spawnFilth>true</spawnFilth>
         <filthDef>Filth_Blood</filthDef>
         
@@ -37,7 +37,7 @@ In your parent definition, find the comps tag and the properties:
         <filthIntRange>1~2</filthIntRange>
         <filthRadius>2</filthRadius>
         
-        <!--■MOTE■-->
+        <!--MOTE-->
         <spawnMote>true</spawnMote>
         <!-- public ThingDef moteDef = ThingDef.Named("Mote_Smoke"); defualt-->
         <moteDef>Mote_LightningGlow</moteDef>
