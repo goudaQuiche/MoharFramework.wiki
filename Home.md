@@ -10,7 +10,7 @@ So far, 7 assemblies are available:
 * [CustomLifeSpan.dll](https://github.com/goudaQuiche/MoharHediffs/wiki/CustomLifeSpan)
 * [FuPoSpa.dll](https://github.com/goudaQuiche/MoharHediffs/wiki/FuPoSpa)
 * [MoharHediffs.dll]()
-* [OLB.dll]()
+* [OLB.dll](https://github.com/goudaQuiche/MoharHediffs/wiki/OLB)
 * [OneHediffPerLifeStage.dll]()
 * [ShieldApparel.dll]()
 * [YouOwnRaceHediggGiver.dll]()
