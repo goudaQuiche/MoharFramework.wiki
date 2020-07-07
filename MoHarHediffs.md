@@ -51,7 +51,7 @@ Makes a pawn immune to another hediff x times or forever
 ## Example:
 * [Hediff_Immunity.xml](https://github.com/goudaQuiche/MoharHediffs/blob/master/Defs/Hediffs/Hediff_Immunity.xml)
 * [Antiprod.xml](https://github.com/goudaQuiche/MoharHediffs/blob/master/Defs/Drugs/Antiprod.xml)
-* [Backstories] MoHAR hediffs\Defs\BackstoryDefs\GuineaPig_Backstories_adult.xml
+* [Backstories](https://github.com/goudaQuiche/MoharHediffs/blob/master/Defs/BackstoryDefs/GuineaPig_Backstories_adult.xml)
 
 # HediffComp_HediffRandom
 ## Purpose:
@@ -125,9 +125,9 @@ Similar to the foot printer hediff but with more colors
         public bool debug = false;
 ```
 ## Examples:
-* Hediff_AnimalProduction.xml
-* Hediff_MaterialProduction.xml
-* GuineaPig_Backstories_adult.xml
+* [Hediff_AnimalProduction.xml](https://github.com/goudaQuiche/MoharHediffs/blob/master/Defs/Hediffs/Hediff_AnimalProduction.xml)
+* [Hediff_MaterialProduction.xml](https://github.com/goudaQuiche/MoharHediffs/blob/master/Defs/Hediffs/Hediff_MaterialProduction.xml)
+* [GuineaPig_Backstories_adult.xml](https://github.com/goudaQuiche/MoharHediffs/blob/master/Defs/BackstoryDefs/GuineaPig_Backstories_adult.xml)
 
 # HediffComp_Steamer
 ## Purpose:
