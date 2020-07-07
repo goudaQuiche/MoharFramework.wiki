@@ -16,11 +16,11 @@ MoHarHediffs
 * spawns filth from time to time
 ## properties:
 * ```<MinTicksBetweenSprays>256</MinTicksBetweenSprays>```
-* ```<MaxTicksBetweenSprays>1024</MaxTicksBetweenSprays>``` Ticks between sprays could be a single property with an intRange.
+* ```<MaxTicksBetweenSprays>1024</MaxTicksBetweenSprays>``` Ticks between sprays.
 * ```<filthDef>Filth_AmnioticFluid</filthDef>``` The filth that will be spawned. You need to define it.
 * ```<debug>false</debug>``` Gives warning debug messages. Type: bool
 ## example: 
-* Hediff_Misc.xml
+* [Hediff_Misc.xml](https://github.com/goudaQuiche/MoharHediffs/blob/master/Defs/Hediffs/Hediff_Misc.xml)
 
 # HediffComp_FootPrinter
 ## Purpose:
@@ -40,9 +40,8 @@ MoHarHediffs
 * ```<bodyPartDef>``` a body part definition that will be the destination of the hediff. You can use Body to match the whole body. Type: bodyPartDef
 * ```<debug>``` Gives warning debug messages. Type: bool
 ## Examples:
-* Hediff_Immunity.xml
-* Antiprod.xml
-* MoharHediff_antiprod
+* [Hediff_Immunity.xml](https://github.com/goudaQuiche/MoharHediffs/blob/master/Defs/Hediffs/Hediff_Immunity.xml)
+* [Antiprod.xml](https://github.com/goudaQuiche/MoharHediffs/blob/master/Defs/Drugs/Antiprod.xml)
 
 # HediffComp_HediffNullifier
 Makes a pawn immune to another hediff x times or forever
@@ -50,9 +49,9 @@ Makes a pawn immune to another hediff x times or forever
 * ```<hediffToNullify>``` A list of hediff to remove after applying this hediff. Type: ```List<HediffDef>```
 * ```<limitedUsageNumber>``` A number of time the hediff should remove the targeted hediffs. Type: integer
 ## Example:
-* Hediff_Immunity.xml
-* Antiprod.xml
-* MoHAR hediffs\Defs\BackstoryDefs\GuineaPig_Backstories_adult.xml
+* [Hediff_Immunity.xml](https://github.com/goudaQuiche/MoharHediffs/blob/master/Defs/Hediffs/Hediff_Immunity.xml)
+* [Antiprod.xml](https://github.com/goudaQuiche/MoharHediffs/blob/master/Defs/Drugs/Antiprod.xml)
+* [Backstories] MoHAR hediffs\Defs\BackstoryDefs\GuineaPig_Backstories_adult.xml
 
 # HediffComp_HediffRandom
 ## Purpose:
