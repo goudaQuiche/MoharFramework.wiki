@@ -1,4 +1,4 @@
-OHPG stands for **O**ne**H**ediff**P**er**G**ender
+OHPG stands for **O**ne **H**ediff **P**er **G**ender
 
 # Purpose:
 HAR has a feature that allows to display different graphics when a hediff is present on a body part. OHPGrelies on this feature. The purpose is to make your race have a distinct hediff on a specific bodypart, to allow graphic variation depending on your race pawn gender.
