@@ -33,8 +33,8 @@ MoHarHediffs
 ## Purpose:
 * Adds an hediff and removes another hediff if they are exclusive. This hediff dissappears after it did its _job_
 ## Properties
-* ```<hediffToNullify>``` A list of hediff to remove when applying this hediff, dont forget the ```<li>```. Type: List<HediffDef>
-* ```<hediffPatternToNullify>``` A list of strings to match hediffDef.defname to remove when applying this hediff, dont forget ```<li>``` . Type: List<HediffDef>
+* ```<hediffToNullify>``` A list of hediff to remove when applying this hediff, dont forget the ```<li>```. Type: ```List<HediffDef>```
+* ```<hediffPatternToNullify>``` A list of strings to match hediffDef.defname to remove when applying this hediff, dont forget ```<li>``` . Type: ```List<HediffDef>```
 * ```<hediffToApply>``` A single hediff to add when applying this hediff. Type: HediffDef
 * ```<bodyDef>``` a body definition that the pawn should have, or the hediff wont be applied. Type: bodyDef
 * ```<bodyPartDef>``` a body part definition that will be the destination of the hediff. You can use Body to match the whole body. Type: bodyPartDef
@@ -47,7 +47,7 @@ MoHarHediffs
 # HediffComp_HediffNullifier
 Makes a pawn immune to another hediff x times or forever
 ## Properties:
-* ```<hediffToNullify>``` A list of hediff to remove after applying this hediff. Type: List<HediffDef>
+* ```<hediffToNullify>``` A list of hediff to remove after applying this hediff. Type: ```List<HediffDef>```
 * ```<limitedUsageNumber>``` A number of time the hediff should remove the targeted hediffs. Type: integer
 ## Example:
 * Hediff_Immunity.xml
@@ -68,7 +68,7 @@ Picks a random hediff form a list and apply it. This hediff dissappears after it
 ## Purpose:
 Adds an hediff when this hediff is removed
 ## Properties:
-* ```<triggeredHediff>``` A list of hediff added when this hediff is removed. Type: List<HediffDef>
+* ```<triggeredHediff>``` A list of hediff added when this hediff is removed. Type: ```List<HediffDef>```
 * ```<debug>``` Gives warning debug messages
 
 # HediffComp_RainbowTrail
