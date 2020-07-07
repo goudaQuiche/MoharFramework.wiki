@@ -5,7 +5,7 @@ HAR has a feature that allows to display different graphics when a hediff is pre
 This hediff is meant to be triggered by a HediffGiverSetDef. The race that is delivered with MoHar, Alien_guineaPig, has one of them.
 
 # Operation:
-Notice that OHPGalso relies on your race gender settings definitions. Check the examples, it _should_ be self explanatory.
+Notice that OHPG also relies on your race gender settings definitions. Check the examples, it _should_ be self explanatory.
 
 # Examples:
 * [Guinea Pig HediffGiverSetDefs](https://github.com/goudaQuiche/MoharHediffs/blob/master/Defs/HediffGiverSetDefs/Gender_HediffGiverSets.xml)
