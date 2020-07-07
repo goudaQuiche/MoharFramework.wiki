@@ -1,4 +1,4 @@
-YORHG stand for **Y**our **O**wn **R**ace **H**ediff**G**iver
+YORHG stands for **Y**our **O**wn **R**ace **H**ediff**G**iver
 
 # Purpose
 HediffGivers from Vanilla are hard if not impossible to reuse for the needs your race could have. This is what YORHG is meant to do : give an option to have hediffs per race without relying on backstories from HAR.
