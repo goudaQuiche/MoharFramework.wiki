@@ -21,4 +21,4 @@ You can also add:
 ```
 Without a tickertype, your apparel will never recharge.
 # Examples:
-* [shieldpants](https://github.com/goudaQuiche/MoharHediffs/blob/master/Defs/ThingDefs_Items/shieldpants.xml)
+* [shieldpants](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/ThingDefs_Items/shieldpants.xml)
