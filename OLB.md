@@ -67,4 +67,4 @@ In your parent definition, find the comps tag and add the properties you like:
 </comps>
 ```
 # Examples in this mod:
-* [patch to make vanilla campFire spawn motes when a worker burns something or cooks](https://github.com/goudaQuiche/MoharHediffs/blob/master/Patches/patch_campFire.xml)
+* [patch to make vanilla campFire spawn motes when a worker burns something or cooks](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Patches/patch_campFire.xml)
