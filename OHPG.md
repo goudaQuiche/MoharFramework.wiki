@@ -8,6 +8,6 @@ This hediff is meant to be triggered by a HediffGiverSetDef. The race that is de
 Notice that OHPG also relies on your race gender settings definitions. Check the examples, it _should_ be self explanatory.
 
 # Examples:
-* [Guinea Pig OHPG HediffGiverSetDefs](https://github.com/goudaQuiche/MoharHediffs/blob/master/Defs/HediffGiverSetDefs/Gender_HediffGiverSets.xml)
-* [Guinea Pig OHPG Hediff definitions](https://github.com/goudaQuiche/MoharHediffs/blob/master/Defs/Hediffs/OneHediffPerGender.xml)
-* [Guinea Pig patch for OHPG](https://github.com/goudaQuiche/MoharHediffs/blob/master/Patches/guineaPig_Add_OneHediffPerGender_HediffGiver.xml)
+* [Guinea Pig OHPG HediffGiverSetDefs](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/HediffGiverSetDefs/Gender_HediffGiverSets.xml)
+* [Guinea Pig OHPG Hediff definitions](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/Hediffs/OneHediffPerGender.xml)
+* [Guinea Pig patch for OHPG](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Patches/guineaPig_Add_OneHediffPerGender_HediffGiver.xml)
