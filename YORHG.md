@@ -83,6 +83,6 @@ Set your hediffGiver in your race definition:
 ```
 
 # Examples:
-* YORHG_Hediff.xml.xml
-* YORHG_HediffGiverSet.xml
-* GuineaPigRace.xml
+* [YORHG_Hediff.xml](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/Hediffs/YORHG_Hediff.xml)
+* [YORHG_HediffGiverSet.xml](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/HediffGiverSetDefs/YORHG_HediffGiverSet.xml)
+* [GuineaPigRace.xml](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/ThingDefs_Races/GuineaPigRace.xml)
