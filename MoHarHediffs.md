@@ -55,7 +55,7 @@ Makes a pawn immune to another hediff x times or forever
 
 # HediffComp_HediffRandom
 ## Purpose:
-Picks a random hediff form a list and apply it. This hediff dissappears after it did its _job_
+Picks a random hediff from a list and applies it. This hediff dissappears after it did its _job_
 ## Properties:
 * ```<hediffPool>``` A list of hediff to randomly add one when applying this hediff
 * ```<bodyDef>``` a body definition that the pawn should have, or the hediff wont be applied
