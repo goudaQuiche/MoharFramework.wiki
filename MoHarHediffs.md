@@ -4,7 +4,7 @@ MoHarHediffs
 * [HediffComp_FootPrinter](https://github.com/goudaQuiche/MoharHediffs/wiki/MoHarHediffs#HediffComp_FootPrinter)
 * [HediffComp_HediffExclusive](https://github.com/goudaQuiche/MoharHediffs/wiki/MoHarHediffs#HediffComp_HediffExclusive)
 * [HediffComp_HediffNullifier](https://github.com/goudaQuiche/MoharHediffs/wiki/MoHarHediffs#HediffComp_HediffNullifier)
-* [HediffComp_MultipleHediff](https://github.com/goudaQuiche/MoharHediffs/wiki/MoHarHediffs#HediffComp_HediffCompProperties_MultipleHediff)
+* [HediffComp_MultipleHediff](https://github.com/goudaQuiche/MoharHediffs/wiki/MoHarHediffs#HediffCompProperties_MultipleHediff)
 * [HediffComp_HediffRandom](https://github.com/goudaQuiche/MoharHediffs/wiki/MoHarHediffs#HediffComp_HediffRandom)
 * [HediffComp_PostRemoveTrigger_HediffAdd](https://github.com/goudaQuiche/MoharHediffs/wiki/MoHarHediffs#HediffComp_PostRemoveTrigger_HediffAdd)
 * [HediffComp_RainbowTrail](https://github.com/goudaQuiche/MoharHediffs/wiki/MoHarHediffs#HediffComp_RainbowTrail)
@@ -64,7 +64,7 @@ Picks a random hediff from a list and applies it. This hediff dissappears after 
 * ```<debug>``` Gives warning debug messages
 * ```hideBySeverity```
 
-# HediffComp_HediffCompProperties_MultipleHediff
+# HediffCompProperties_MultipleHediff
 ## Purpose:
 Apply multiple hediffs at once. This hediff dissappears after it did its _job_
 ## Properties:
