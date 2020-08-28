@@ -72,6 +72,9 @@ Apply multiple hediffs at once. This hediff dissappears after it did its _job_
 * ```<bodyDef>``` a body definition that the pawn should have, or the hediff wont be applied
 * ```<bodyPartDef>``` a list of body parts that will be the destination of the hediff.
 * ```<debug>``` Gives warning debug messages
+## Examples:
+* [Hediff_MultipleHediff.xml](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/Hediffs/Hediff_MultipleHediff.xml)
+* [TwoDiseases.xml](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/Drugs/TwoDiseases.xml)
 
 # HediffComp_PostRemoveTrigger_HediffAdd
 ## Purpose:
