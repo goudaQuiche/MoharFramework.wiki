@@ -1,0 +1,55 @@
+# Purpose
+Allows to draw one or more textures above a thing
+- Option to link a texture depending on the stuff the thing is made of
+- Condition the display if the thing is fueled, powered, has a worker, is selected, reserved or not, or simply dont condition the display
+- Browse through different textures in real time. If you want to test different options without having to change your xml files, each time, it accelerates the procedure.
+- Scale your texture or offset it
+- Make the opacity, rotation, scale vary over time, based on the game ticks.
+
+# How to
+Define some motes to store and setup the texture you need:
+```
+<ThingDef ParentName="MoteBase">
+	<defName>MyTexture</defName>
+	<graphicData>
+		<texPath>Things/Mote/ExplosionFlash</texPath>
+		<shaderType>Transparent</shaderType>
+	</graphicData>
+	<altitudeLayer>MoteOverhead</altitudeLayer>
+</ThingDef>
+
+<ThingDef ParentName="MoteBase">
+	<defName>MyTexture2</defName>
+	<graphicData>
+		<texPath>Things/Mote/ShotFlash</texPath>
+		<shaderType>Transparent</shaderType>
+	</graphicData>
+	<altitudeLayer>MoteOverhead</altitudeLayer>
+</ThingDef>
+```
+
+Find or add the comp xml block in your ThingDef Definition and add instanciate the comp
+```
+<comps>
+	<li Class="ConPoDra.CompProperties_ConditionalPostDraw">
+		<postDraw>
+			<li>
+				<label>change target shape</label>
+
+				<materialPool>
+					<li>MyTexture</li>
+					<li>MyTexture2</li>
+				</materialPool>
+
+				<scale>3</scale>
+
+				<condition>
+					<noCondition>true</noCondition>
+				</condition>
+
+				<allowMaterialBrowse>true</allowMaterialBrowse>
+			</li>
+		</postDraw>
+	</li>
+</comps>
+```
