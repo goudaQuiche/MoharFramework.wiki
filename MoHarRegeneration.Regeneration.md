@@ -40,7 +40,7 @@ Create a hediffDef:
 
 					<!-- <MoteDef>Mote_TendingBloodloss</MoteDef> -->
 				</BloodLossTendingParams>
-`				<debug>true</debug>
+				<debug>true</debug>
 			</li>
 		</comps>
 	</HediffDef>
