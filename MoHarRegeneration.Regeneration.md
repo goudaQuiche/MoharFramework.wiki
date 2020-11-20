@@ -11,37 +11,38 @@ Each category can be configured :
 
 # How to instanciate
 Create a hediffDef:
+
 `
-	<HediffDef ParentName="HiddenHediffBase">
+<HediffDef ParentName="HiddenHediffBase">
+	<defName>Hediff_Regeneration</defName>
+	<hediffClass>HediffWithComps</hediffClass>
 
-		<defName>Hediff_Regeneration</defName>
-		<hediffClass>HediffWithComps</hediffClass>
+	<description>Hediff_Regeneration test.</description>
+	<label>Hediff_Regeneration test.</label>
+	<labelNoun>Hediff_Regeneration.labelNoun</labelNoun>
 
-		<description>Hediff_Regeneration test.</description>
-		<label>Hediff_Regeneration test.</label>
-		<labelNoun>Hediff_Regeneration.labelNoun</labelNoun>
+	<scenarioCanAdd>false</scenarioCanAdd>
 
-		<scenarioCanAdd>false</scenarioCanAdd>
+	<comps>
+		<li Class="MoharRegeneration.HediffCompProperties_Regeneration">
 
-		<comps>
-			<li Class="MoharRegeneration.HediffCompProperties_Regeneration">
+			<CheckingTicksPeriod>300</CheckingTicksPeriod>
 
-				<CheckingTicksPeriod>300</CheckingTicksPeriod>
+			<!-- Tending -->
+			<BloodLossTendingParams>
+				<TreatmentLabel>blood loss tending</TreatmentLabel>
 
-				<!-- Tending -->
-				<BloodLossTendingParams>
-					<TreatmentLabel>blood loss tending</TreatmentLabel>
+				<PeriodBase>120~180</PeriodBase>
+				<HealingQuality>.75~2</HealingQuality>
 
-					<PeriodBase>120~180</PeriodBase>
-					<HealingQuality>.75~2</HealingQuality>
+				<HungerCost>.03</HungerCost>
+				<RestCost>.04</RestCost>
 
-					<HungerCost>.03</HungerCost>
-					<RestCost>.04</RestCost>
+				<!-- <MoteDef>Mote_TendingBloodloss</MoteDef> -->
+			</BloodLossTendingParams>
 
-					<!-- <MoteDef>Mote_TendingBloodloss</MoteDef> -->
-				</BloodLossTendingParams>
-				<debug>true</debug>
-			</li>
-		</comps>
-	</HediffDef>
+			<debug>true</debug>
+		</li>
+	</comps>
+</HediffDef>
 `
