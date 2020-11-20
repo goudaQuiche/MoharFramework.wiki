@@ -46,3 +46,5 @@ Create a hediffDef:
 	</comps>
 </HediffDef>
 ```
+#Example
+https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/Hediffs/Hediff_Regeneration.xml
