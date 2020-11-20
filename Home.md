@@ -1,11 +1,9 @@
 Welcome to the MoharHediffs wiki!
 
-![MoHaR hediffs steam](https://steamuserimages-a.akamaihd.net/ugc/1021696642365399037/635C8E464670D1DAEFC64B1B865F8E21DCAD480C/)
+![MoHaR hediffs imgur](https://i.imgur.com/3FlMfAk.png)
 
-Disclaimer:
-This mod is a sandbox to me. The items/things/apparels/definitions it contains are not meant to be balanced for a regular gameplay. They are meant to test things out. Dont forget to desactivate the mod if you want to play a game, or weird/infuriating things could happen.
+This mod provides assemblies to create hediffcomp and comp that will give new behaviors to your mod creations.
 
-So far, 7 assemblies are available:
 
 * [CustomLifeSpan.dll](https://github.com/goudaQuiche/MoharHediffs/wiki/CLS)
 * [FuPoSpa.dll](https://github.com/goudaQuiche/MoharHediffs/wiki/FuPoSpa)
