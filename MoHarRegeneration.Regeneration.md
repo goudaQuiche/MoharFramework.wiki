@@ -12,7 +12,7 @@ Each category can be configured :
 # How to instanciate
 Create a hediffDef:
 
-`
+```
 <HediffDef ParentName="HiddenHediffBase">
 	<defName>Hediff_Regeneration</defName>
 	<hediffClass>HediffWithComps</hediffClass>
@@ -45,4 +45,4 @@ Create a hediffDef:
 		</li>
 	</comps>
 </HediffDef>
-`
+```
