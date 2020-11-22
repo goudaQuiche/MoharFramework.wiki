@@ -26,18 +26,8 @@ In your parent definition, find the comps tag and add the properties you like:
 				<whenFueled>true</whenFueled>
 				<buildingCentered>true</buildingCentered>
 
-				<!--
-						<offset>
-						<North>0,0</North>
-						<East>1,0</East>
-						<South></South>
-						<West></West>
-						</offset>
-						<randomOffset></randomOffset>
-						-->
-
 				<rotationRate>-30~30</rotationRate>
-				<!-- <exactRotation></exactRotation> -->
+
 				<xVelocity>30~40</xVelocity>
 				<yVelocity>.5~.7</yVelocity>
 
