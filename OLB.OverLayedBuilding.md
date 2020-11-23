@@ -72,6 +72,19 @@ general conditions for the mote to wait for emission
    <coexistsWithSame>
    <coexistsWithOther>
 ```
+
+## general parameter
+```
+<workerReservationUpdateFrequency>15</workerReservationUpdateFrequency>
+```
+The number of ticks waited before we update the reservation variable that is used to know if a worker is doing something.
+
+## debug options
+```<debug>true<debug>```
+it can be used for the whole comp, but also for each item you add. The whole comp also accepts
+```<verboseLevel>1</verboseLevel>```
+Which can be set from 1 to 3.
+
 # How to instanciate
 In your parent definition, find the comps tag and add the properties you like:
 
