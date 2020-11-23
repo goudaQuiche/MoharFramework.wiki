@@ -6,6 +6,7 @@ For now, this comp triggers mote spawning on buildings when a condition is met.
 # Operation
 Only one condition is available per mote, but you can have multiple motes and have one condition for each of them.
 Available conditions are:
+## <condition>
 ```
 <condition>
    <ifFueled>
@@ -26,8 +27,9 @@ Available conditions are:
 ```
 if no condition is specified, the mote will always be emitted.
 
+## origin
 ```
-<origin><origin>
+<origin>BuildingCenter<origin>
 ```
 Accepts different values:
 * BuildingCenter
@@ -36,6 +38,30 @@ Accepts different values:
 * WorkerCell
 * WorkerHead
 
+## <transformation>
+```
+<offset>
+<north>0, 2</north>
+<east>0, 1</east>
+<west>1, 2</west>
+<south>2, 1</south>
+</offset>
+
+<randomXOffset>1~12</randomXOffset>
+<randomYOffset>3~5</randomYOffset>
+
+<exactRotation>-60~180</exactRotation>
+<rotationRate>-10~10</rotationRate>
+
+<xVelocity>60~80</xVelocity>
+<yVelocity>4~8</yVelocity>
+
+<randomHalfRotation>0.4~.8</randomHalfRotation>
+
+<scale>0.8~1.5<scale>
+```
+
+## general conditions
 general conditions for the mote to wait for emission
 ```
    <graceTicks>
