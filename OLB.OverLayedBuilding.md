@@ -38,28 +38,32 @@ Accepts different values:
 * WorkerCell
 * WorkerHead
 
-## <transformation>
+## transformation
 ```
-<offset>
-<north>0, 2</north>
-<east>0, 1</east>
-<west>1, 2</west>
-<south>2, 1</south>
-</offset>
+<transformation>
+	<offset>
+		<north>0, 2</north>
+		<east>0, 1</east>
+		<west>1, 2</west>
+		<south>2, 1</south>
+	</offset>
 
-<randomXOffset>1~12</randomXOffset>
-<randomYOffset>3~5</randomYOffset>
+	<randomXOffset>1~12</randomXOffset>
+	<randomYOffset>3~5</randomYOffset>
 
-<exactRotation>-60~180</exactRotation>
-<rotationRate>-10~10</rotationRate>
+	<exactRotation>-60~180</exactRotation>
+	<rotationRate>-10~10</rotationRate>
 
-<xVelocity>60~80</xVelocity>
-<yVelocity>4~8</yVelocity>
+	<xVelocity>60~80</xVelocity>
+	<yVelocity>4~8</yVelocity>
 
-<randomHalfRotation>0.4~.8</randomHalfRotation>
+	<randomHalfRotation>0.4~.8</randomHalfRotation>
 
-<scale>0.8~1.5<scale>
+	<scale>0.8~1.5</scale>
+</transformation>
 ```
+Even if you dont want any transformation, you must at least have 
+```<transformation/>```
 
 ## general conditions
 general conditions for the mote to wait for emission
