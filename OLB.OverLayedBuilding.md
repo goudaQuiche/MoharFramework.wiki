@@ -78,40 +78,40 @@ In your parent definition, find the comps tag and add the properties you like:
 ```
 <comps>
 	<li Class="OLB.CompProperties_Decorate">
-				<mote>
-					<li>
-						<label>regularSmoke</label>
-						<moteDef>MyMote_Smoke</moteDef>
-						
-						<condition>
-							<ifFueled>true</ifFueled>
-						</condition>
+		<mote>
+			<li>
+				<label>regularSmoke</label>
+				<moteDef>MyMote_Smoke</moteDef>
 
-						<origin>BuildingCenter</origin>
+				<condition>
+					<ifFueled>true</ifFueled>
+				</condition>
 
-						<transformation>
-							<rotationRate>-30~30</rotationRate>
-							<xVelocity>30~40</xVelocity>
-							<yVelocity>.5~.7</yVelocity>
-							<scale>1.5~2.5</scale>
-						</transformation>
+				<origin>BuildingCenter</origin>
 
-						<graceTicks>60</graceTicks>
-						
-						<coexistsWithOther>true</coexistsWithOther>
-					</li>
+				<transformation>
+					<rotationRate>-30~30</rotationRate>
+					<xVelocity>30~40</xVelocity>
+					<yVelocity>.5~.7</yVelocity>
+					<scale>1.5~2.5</scale>
+				</transformation>
 
-					<li>
-						<label>smokeWhenBurningDrugs</label>
-						<moteDef>MyMote_DarkSmoke</moteDef>
-						
-						<condition>
-							<ifFueled>true</ifFueled>
-							<ifWorker>true</ifWorker>
-							<includeJob>
-								<li>DoBill</li>
-							</includeJob>
-							<!--
+				<graceTicks>60</graceTicks>
+
+				<coexistsWithOther>true</coexistsWithOther>
+			</li>
+
+			<li>
+				<label>smokeWhenBurningDrugs</label>
+				<moteDef>MyMote_DarkSmoke</moteDef>
+
+				<condition>
+					<ifFueled>true</ifFueled>
+					<ifWorker>true</ifWorker>
+					<includeJob>
+						<li>DoBill</li>
+					</includeJob>
+					<!--
 							<excludeJob>
 								<li>Repair</li>
 								<li>FixBrokenDownBuilding</li>
@@ -119,36 +119,36 @@ In your parent definition, find the comps tag and add the properties you like:
 								<li>Uninstall</li>
 							</excludeJob>
 							-->
-							<includeRecipe>
-								<li>BurnDrugs</li>
-							</includeRecipe>
-						</condition>
+					<includeRecipe>
+						<li>BurnDrugs</li>
+					</includeRecipe>
+				</condition>
 
-						<origin>BuildingCenter</origin>
+				<origin>BuildingCenter</origin>
 
-						<transformation>
-							<rotationRate>-40~40</rotationRate>
+				<transformation>
+					<rotationRate>-40~40</rotationRate>
 
-							<xVelocity>40~50</xVelocity>
-							<yVelocity>1~2</yVelocity>
+					<xVelocity>40~50</xVelocity>
+					<yVelocity>1~2</yVelocity>
 
-							<scale>1.5~2.5</scale>
-						</transformation>
+					<scale>1.5~2.5</scale>
+				</transformation>
 
-						<graceTicks>15</graceTicks>
+				<graceTicks>15</graceTicks>
 
-						<coexistsWithSame>true</coexistsWithSame>
-						<coexistsWithOther>true</coexistsWithOther>
-						
-						<debug>true</debug>
-					</li>
-				</mote>
+				<coexistsWithSame>true</coexistsWithSame>
+				<coexistsWithOther>true</coexistsWithOther>
 
-				<workerReservationUpdateFrequency>10</workerReservationUpdateFrequency>
 				<debug>true</debug>
-				<!-- <verboseLevel>3</verboseLevel> -->
 			</li>
+		</mote>
+
+		<workerReservationUpdateFrequency>10</workerReservationUpdateFrequency>
+		<debug>true</debug>
+		<!-- <verboseLevel>3</verboseLevel> -->
+	</li>
 </comps>
 ```
 # Examples in this mod:
-* [patch to make vanilla campFire spawn motes when a worker burns something or cooks](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Patches/patch_campFire.xml)
+* [patch to make vanilla campFire spawn motes when a worker burns drugs](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Patches/patch_campFire.xml)
