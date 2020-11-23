@@ -7,13 +7,41 @@ For now, this comp triggers mote spawning on buildings when a condition is met.
 Only one condition is available per mote, but you can have multiple motes and have one condition for each of them.
 Available conditions are:
 ```
-<whenFueled>
-<whenPowered>
-<whenFueledAndPowered>
-<whenWorker>
-<noCondition>
-```
+<condition>
+   <ifFueled>
+   <ifPowered>
 
+   <ifWorker>
+   <ifWorkerOnInteractionCell>
+   <ifWorkerTouch>
+
+   <includeJob>
+   <excludeJob>
+
+   <includeRecipe>
+   <excludeRecipe>
+
+   <ifSelected>
+<condition>
+```
+if no condition is specified, the mote will always be emitted.
+
+```
+<origin><origin>
+```
+Accepts different values:
+* BuildingCenter
+* InteractionCell
+* BetweenWorkerAndBuilding
+* WorkerCell
+* WorkerHead
+
+general conditions for the mote to wait for emission
+```
+   <graceTicks>
+   <coexistsWithSame>
+   <coexistsWithOther>
+```
 # How to instanciate
 In your parent definition, find the comps tag and add the properties you like:
 
