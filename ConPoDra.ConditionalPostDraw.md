@@ -6,6 +6,32 @@ Allows to draw one or more textures above a thing
 - Scale your texture or offset it
 - Make the opacity, rotation, scale vary over time, based on the game ticks.
 
+## Available conditions
+```
+<ifFueled></ifFueled>
+<ifPowered></ifPowered>
+
+<ifReserved></ifReserved>
+<ifNotReserved></ifNotReserved>
+
+<ifClaimantOnInteractionCell></ifClaimantOnInteractionCell>
+<ifSelected></ifSelected>
+
+<noCondition></noCondition>
+```
+
+## Available transformation
+<offset>(0.1, 0, 0.8)</offset>
+
+<scale>(0.5, 2)</scale>
+<tickDrivenScale>true</tickDrivenScale>
+<xScaleRange>.5~2</xScaleRange>
+<yScaleRange>.5~2</yScaleRange>
+
+<tickDrivenRotation>true</tickDrivenRotation>
+<rotationSpeed>1</rotationSpeed>
+<vanillaPulse>true</vanillaPulse>
+
 # How to
 Define some motes to store and setup the texture you need:
 ```
