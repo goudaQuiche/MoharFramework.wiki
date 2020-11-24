@@ -6,6 +6,11 @@ Allows to draw one or more textures above a thing
 - Scale your texture or offset it
 - Make the opacity, rotation, scale vary over time, based on the game ticks.
 
+# Prerequesites
+Your thingDef must have a tickerType
+```<tickerType>Rare</tickerType>```
+Some things already have it by default. Check the xml definition and/or its parent(s).
+
 ## Available conditions
 ```
 <ifFueled>false</ifFueled>
@@ -56,7 +61,7 @@ Define some motes to store and setup the texture you need:
 </ThingDef>
 ```
 
-Find or add the comp xml block in your ThingDef Definition and add instanciate the comp
+Find the comp xml block in your ThingDef Definition and add the comp properties
 ```
 <comps>
 	<li Class="ConPoDra.CompProperties_ConditionalPostDraw">
