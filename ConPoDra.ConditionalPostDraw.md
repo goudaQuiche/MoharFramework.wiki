@@ -21,6 +21,7 @@ Allows to draw one or more textures above a thing
 ```
 
 ## Available transformation
+```
 <offset>(0.1, 0, 0.8)</offset>
 
 <scale>(0.5, 2)</scale>
@@ -31,6 +32,7 @@ Allows to draw one or more textures above a thing
 <tickDrivenRotation>true</tickDrivenRotation>
 <rotationSpeed>1</rotationSpeed>
 <vanillaPulse>true</vanillaPulse>
+```
 
 # How to
 Define some motes to store and setup the texture you need:
