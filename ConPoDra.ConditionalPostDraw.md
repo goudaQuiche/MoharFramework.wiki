@@ -8,16 +8,16 @@ Allows to draw one or more textures above a thing
 
 ## Available conditions
 ```
-<ifFueled></ifFueled>
-<ifPowered></ifPowered>
+<ifFueled>false</ifFueled>
+<ifPowered>false</ifPowered>
 
-<ifReserved></ifReserved>
-<ifNotReserved></ifNotReserved>
+<ifReserved>true</ifReserved>
+<ifNotReserved>false</ifNotReserved>
 
-<ifClaimantOnInteractionCell></ifClaimantOnInteractionCell>
-<ifSelected></ifSelected>
+<ifClaimantOnInteractionCell>false</ifClaimantOnInteractionCell>
+<ifSelected>false</ifSelected>
 
-<noCondition></noCondition>
+<noCondition>false</noCondition>
 ```
 
 ## Available transformation
