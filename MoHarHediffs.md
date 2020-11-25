@@ -8,6 +8,7 @@ MoHarHediffs
 * [HediffComp_MultipleHediff](https://github.com/goudaQuiche/MoharHediffs/wiki/MoHarHediffs#HediffCompProperties_MultipleHediff)
 * [HediffComp_HediffRandom](https://github.com/goudaQuiche/MoharHediffs/wiki/MoHarHediffs#HediffComp_HediffRandom)
 * [HediffComp_PostRemoveTrigger_HediffAdd](https://github.com/goudaQuiche/MoharHediffs/wiki/MoHarHediffs#HediffComp_PostRemoveTrigger_HediffAdd)
+* [Hediff_RandomSpawnerUponDeath](https://github.com/goudaQuiche/MoharHediffs/wiki/MoHarHediffs#Hediff_RandomSpawnerUponDeath)
 * [HediffComp_RainbowTrail](https://github.com/goudaQuiche/MoharHediffs/wiki/MoHarHediffs#HediffComp_RainbowTrail)
 * [HediffComp_Spawner](https://github.com/goudaQuiche/MoharHediffs/wiki/MoHarHediffs#HediffComp_Spawner)
 * [HediffComp_Steamer](https://github.com/goudaQuiche/MoharHediffs/wiki/MoHarHediffs#HediffComp_Steamer)
@@ -120,12 +121,13 @@ Adds an hediff when this hediff is removed
 # HediffComp_RainbowTrail
 Similar to the foot printer hediff but with more colors
 ## Examples:
-* Hediff_Trailer.xml
+* [Hediff_Trailer.xml](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/Hediffs/Hediff_Trailer.xml)
+* [Hediff_Trailer_More.xml](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/Hediffs/Hediff_Trailer_More.xml)
 
 # HediffComp_RandySpawnUponDeath
 Spawns pawn(s) or thing(s) upon hediff pawn death
 ## Examples:
-* Hediff_RandomSpawnerUponDeath.xml(https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/Hediffs/Hediff_RandomSpawnerUponDeath.xml)
+* [Hediff_RandomSpawnerUponDeath.xml](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/Hediffs/Hediff_RandomSpawnerUponDeath.xml)
 
 # HediffComp_Spawner
 ## Purpose:
@@ -189,7 +191,7 @@ spawns a steam puff from time to time
 * ```<MaxTicksBetweenSprays>1024</MaxTicksBetweenSprays>``` Ticks between sprays could be a single property with an intRange.
 * ```<debug>true</debug>``` Gives warning debug messages
 ## example: 
-* Hediff_Misc.xml
+* [Hediff_Misc.xml](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/Hediffs/Hediff_Misc.xml)
 
 # HediffComp_TrailLeaver
 ## Purpose
