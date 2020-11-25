@@ -1,5 +1,6 @@
 MoHarHediffs
 
+* [HediffComp_AnotherRandom](https://github.com/goudaQuiche/MoharHediffs/wiki/MoHarHediffs#HediffComp_AnotherRandom)
 * [hediffcomp_filther](https://github.com/goudaQuiche/MoharHediffs/wiki/MoHarHediffs#hediffcomp_filther)
 * [HediffComp_FootPrinter](https://github.com/goudaQuiche/MoharHediffs/wiki/MoHarHediffs#HediffComp_FootPrinter)
 * [HediffComp_HediffExclusive](https://github.com/goudaQuiche/MoharHediffs/wiki/MoHarHediffs#HediffComp_HediffExclusive)
