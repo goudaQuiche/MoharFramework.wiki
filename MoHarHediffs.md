@@ -12,6 +12,39 @@ MoHarHediffs
 * [HediffComp_Steamer](https://github.com/goudaQuiche/MoharHediffs/wiki/MoHarHediffs#HediffComp_Steamer)
 * [HediffComp_TrailLeaver](https://github.com/goudaQuiche/MoharHediffs/wiki/MoHarHediffs#HediffComp_TrailLeaver)
 
+# HediffComp_AnotherRandom
+## Purpose:
+* A fusion of multiple and random. can do everything these hediffs were able to, but with additionnal options. 
+## properties:
+General hediff trigger options:
+```
+<hediffToApplyNumRange>
+<excludePickedItems>
+<excludeRandomlyNotApplied>
+<conditionsToApplyHediffs>
+<defaultCondition>
+```
+Hediff options:
+```
+<weight>
+<applyChance>
+<specificCondition>
+```
+Condition options:
+```
+<bodyPart>
+  <bodyPartTag>
+  <bodyPartDef>
+  <bodyPartLabel>
+<pawn>
+  <race>
+  <ageRange>
+  <gender>
+```
+## example: 
+* [Hediff_AnotherRandom.xml](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/Hediffs/Hediff_AnotherRandom.xml)
+
+
 # HediffComp_Filther
 ## Purpose:
 * spawns filth from time to time
