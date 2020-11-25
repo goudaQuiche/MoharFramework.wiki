@@ -122,6 +122,11 @@ Similar to the foot printer hediff but with more colors
 ## Examples:
 * Hediff_Trailer.xml
 
+# HediffComp_RandySpawnUponDeath
+Spawns pawn(s) or thing(s) upon hediff pawn death
+## Examples:
+* Hediff_RandomSpawnerUponDeath.xml(https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/Hediffs/Hediff_RandomSpawnerUponDeath.xml)
+
 # HediffComp_Spawner
 ## Purpose:
 * Will spawn pawns or things from time to time
