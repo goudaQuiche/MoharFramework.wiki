@@ -4,9 +4,11 @@ My example checks if a foot is missing. It should work for any hediff(missingBod
 
 https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/ThoughtDefs/missingFootSadness.xml
 
-`<race>MyRace<race>` filters the thought for a specific race
-`<hediff>MissingBodyPart</hediff>` the hediff that we check to maybe trigger the thought
-`<ignoreThoughtIfAddedPart>true</ignoreThoughtIfAddedPart>` if any added part is detected on the limb, the thought will be ignored
+* `<race>MyRace<race>` filters the thought for a specific race
+* `<hediff>MissingBodyPart</hediff>` the hediff that we check to maybe trigger the thought
+* `<ignoreThoughtIfAddedPart>true</ignoreThoughtIfAddedPart>` if any added part is detected on the limb, the thought will be ignored
+
+* 
 ```xml
 <applyThoughtHediffList>
             <li>WoodenFoot</li>
@@ -14,14 +16,17 @@ https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/ThoughtDefs
             <li>SimpleProstheticLeg</li>
         </applyThoughtHediffList>```
 Even if an added part of this type is met, the thought will still be applied
+* 
 ```xml
         <ignoreThoughtHediffList>
             <li>BionicLeg</li>
             <li>ArchotechLeg</li>
         </ignoreThoughtHediffList>```
 The thought wont trigger if the limb has this hediff
-`<bodyPart>Foot</bodyPart>` The bodypart that we check. Note that you can also use `bodyPartLabel` for a more specific limb
-`<bpNum>2</bpNum>` the number of bodypart affected by the hediff for us to trigger the thought
+
+* `<bodyPart>Foot</bodyPart>` The bodypart that we check. Note that you can also use `bodyPartLabel` for a more specific limb
+* `<bpNum>2</bpNum>` the number of bodypart affected by the hediff for us to trigger the thought
+* 
 ```xml
 <lifeStages>
             <li>HumanlikeAdult</li>
