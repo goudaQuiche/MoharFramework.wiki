@@ -8,7 +8,7 @@ https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/ThoughtDefs
 * `<hediff>MissingBodyPart</hediff>` the hediff that we check to maybe trigger the thought
 * `<ignoreThoughtIfAddedPart>true</ignoreThoughtIfAddedPart>` if any added part is detected on the limb, the thought will be ignored
 
-* 
+* `<applyThoughtHediffList>` Even if an added part of this type is met, the thought will still be applied
 
 ```
 <applyThoughtHediffList>
@@ -18,19 +18,17 @@ https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/ThoughtDefs
 </applyThoughtHediffList>
 ```
 
-Even if an added part of this type is met, the thought will still be applied
-* 
+* `<ignoreThoughtHediffList>` The thought wont trigger if the limb has this hediff
 ```
         <ignoreThoughtHediffList>
             <li>BionicLeg</li>
             <li>ArchotechLeg</li>
         </ignoreThoughtHediffList>
 ```
-The thought wont trigger if the limb has this hediff
 
 * `<bodyPart>Foot</bodyPart>` The bodypart that we check. Note that you can also use `bodyPartLabel` for a more specific limb
 * `<bpNum>2</bpNum>` the number of bodypart affected by the hediff for us to trigger the thought
-* 
+* `<lifeStages>` The thought will only be triggered if the pawn has his lifeStage included in this list
 ```
 <lifeStages>
             <li>HumanlikeAdult</li>
@@ -38,6 +36,5 @@ The thought wont trigger if the limb has this hediff
             <li>HumanlikeOld</li>
         </lifeStages>
 ```
-The thought will only be triggered if the pawn has his lifeStage included in this list
 
 Note that `ignoreThoughtIfAddedPart` and the Black/White list system are exclusive and dont work together
