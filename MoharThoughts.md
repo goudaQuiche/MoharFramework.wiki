@@ -1,9 +1,12 @@
+# Purpose
 In the example I worked on, it triggers a thought when a foot is missing.
 
 My example checks if a foot is missing. It should work for any hediff(missingBodyPart is a hediff). There is a lifeStage filter, and you can ignore or not the thought if another hediff is present on the same limb(in my case, it was bionic leg/bionic foot/peg leg/prosthetic leg/...). It's like a blacklist/whitelist for the thought, but I chose to make the field more talkative.
 
+# Example
 https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/ThoughtDefs/missingFootSadness.xml
 
+# Fields
 * `<race>MyRace<race>` filters the thought for a specific race
 * `<hediff>MissingBodyPart</hediff>` the hediff that we check to maybe trigger the thought
 * `<ignoreThoughtIfAddedPart>true</ignoreThoughtIfAddedPart>` if any added part is detected on the limb, the thought will be ignored
