@@ -9,7 +9,7 @@ https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/ThoughtDefs
 # Fields
 * `<race>MyRace<race>` filters the thought for a specific race
 * `<hediff>MissingBodyPart</hediff>` the hediff that we check to maybe trigger the thought
-* `<ignoreThoughtIfAddedPart>true</ignoreThoughtIfAddedPart>` if any added part is detected on the limb, the thought will be ignored
+* `<ignoreThoughtIfAddedPart>true</ignoreThoughtIfAddedPart>` if any added part is detected on the limb, the thought will be ignored. Note that `ignoreThoughtIfAddedPart` and the Black/White list system are exclusive and dont work together
 
 * `<applyThoughtHediffList>` Even if an added part of this type is met, the thought will still be applied
 
@@ -39,5 +39,3 @@ https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/ThoughtDefs
             <li>HumanlikeOld</li>
         </lifeStages>
 ```
-
-Note that `ignoreThoughtIfAddedPart` and the Black/White list system are exclusive and dont work together
