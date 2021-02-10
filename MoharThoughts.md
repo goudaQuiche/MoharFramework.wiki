@@ -1,4 +1,4 @@
-In the example I worked on, It triggers a thought when a horn is missing.
+In the example I worked on, It triggers a thought when a foot is missing.
 
 My example checks if a foot is missing. It should work for any hediff(missingBodyPart is a hediff). There is a lifeStage filter, and you can ignore or not the thought if another hediff is present on the same limb(in my case, it was bionic leg/bionic foot/peg leg/prosthetic leg/...). It's like a blacklist/whitelist for the thought, but I chose to make the field more talkative.
 
@@ -9,29 +9,30 @@ https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/ThoughtDefs
 * `<ignoreThoughtIfAddedPart>true</ignoreThoughtIfAddedPart>` if any added part is detected on the limb, the thought will be ignored
 
 * 
-```xml
-<applyThoughtHediffList>
+
+`<applyThoughtHediffList>
             <li>WoodenFoot</li>
             <li>PegLeg</li>
             <li>SimpleProstheticLeg</li>
-        </applyThoughtHediffList>```
+        </applyThoughtHediffList>`
 Even if an added part of this type is met, the thought will still be applied
 * 
-```xml
+`xml
         <ignoreThoughtHediffList>
             <li>BionicLeg</li>
             <li>ArchotechLeg</li>
-        </ignoreThoughtHediffList>```
+        </ignoreThoughtHediffList>`
 The thought wont trigger if the limb has this hediff
 
 * `<bodyPart>Foot</bodyPart>` The bodypart that we check. Note that you can also use `bodyPartLabel` for a more specific limb
 * `<bpNum>2</bpNum>` the number of bodypart affected by the hediff for us to trigger the thought
 * 
-```xml
+`
 <lifeStages>
             <li>HumanlikeAdult</li>
             <li>HumanlikeMature</li>
             <li>HumanlikeOld</li>
-        </lifeStages>``` The thought will only be triggered if the pawn has his lifeStage included in this list
+        </lifeStages>`
+The thought will only be triggered if the pawn has his lifeStage included in this list
 
 Note that `ignoreThoughtIfAddedPart` and the Black/White list system are exclusive and dont work together
