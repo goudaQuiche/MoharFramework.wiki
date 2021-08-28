@@ -1,3 +1,9 @@
+# What is needed
+* Splitting Factions into Factions and Cultures.
+* Converting bodyAddons to 1.3
+* Using AtlasSize
+* Updating pawnkinds to 1.3
+
 # Race Def stuff
 
 * ```<nameGenerator>NamerPersonTribal</nameGenerator>``` does not exist anymore. the actual name is now dictated by the culture def the faction uses
@@ -23,4 +29,4 @@
 * ```<initialWillRange>0~1</initialWillRange>``` and ```<initialResistanceRange>10~17</initialResistanceRange>``` these are for recruiting/ideo conversion difficulties
 * ideology specific pawnkinds, like loggers, hunters, pilgrims and so on are optional
 
-**Shauaputa** is responsible for this.
+**Shauaputa** and **Twoscythe** are responsible for this.
