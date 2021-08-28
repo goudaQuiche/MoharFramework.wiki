@@ -8,7 +8,7 @@
 
 # Body Def stuff
 
-* <woundAnchorTag>LeftEye</woundAnchorTag> wound anchors need to be added to eyes, so the game knows when to draw the eye "body addons"
+* '<woundAnchorTag>LeftEye</woundAnchorTag>' wound anchors need to be added to eyes, so the game knows when to draw the eye "body addons"
 * tongue is going to be added soon          
 
 # Faction Def stuff:
