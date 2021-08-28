@@ -1,24 +1,24 @@
 # Race Def stuff
 
-* <nameGenerator>NamerPersonTribal</nameGenerator> does not exist anymore. the actual name is now dictated by the culture def the faction uses
-* <hairSettings> becomes <styleSettings> inside the alienRace nodes. (has options for overrides for tatoos, beards and hair. already on HAR wiki)
-* <defaultOffset>Head</defaultOffset> needs to exist in body addons. To use the old offsets, use the 'Tail' default instead
+* ```<nameGenerator>NamerPersonTribal</nameGenerator>``` does not exist anymore. the actual name is now dictated by the culture def the faction uses
+* ```<hairSettings>``` becomes ```<styleSettings>``` inside the alienRace nodes. (has options for overrides for tatoos, beards and hair. already on HAR wiki)
+* ```<defaultOffset>Head</defaultOffset>``` needs to exist in body addons. To use the old offsets, use the 'Tail' default instead
 * layerOffset of body addons have been moved to the directions
 * woundReplacements added to part generator. They are incredibly annoying to figure out. Check another mod for examples and suffer 
 
 # Body Def stuff
 
-* '<woundAnchorTag>LeftEye</woundAnchorTag>' wound anchors need to be added to eyes, so the game knows when to draw the eye "body addons"
+* ```<woundAnchorTag>LeftEye</woundAnchorTag>``` wound anchors need to be added to eyes, so the game knows when to draw the eye "body addons"
 * tongue is going to be added soon          
 
 # Faction Def stuff:
 
 * startingGoodwill, naturalColonyGoodwill, goodwillDailyGain and goodwillDailyFall, hairTags do not exist anymore. These are added by the ideo/culture, or manually per faction
-* <allowedCultures><li>Corunan</li></allowedCultures> what culture the faction uses disallowedMemes, disallowedPrecepts, structureMemeWeights and so on, to fine tune what ideo things NPC factions can spawn with
-* <pawnNameMaker>NamerPersonTribal</pawnNameMaker> doest not exist anymore. name gen is based on culture
-* <maxConfigurableAtWorldCreation>9999</maxConfigurableAtWorldCreation> & <configurationListOrderPriority>10</configurationListOrderPriority>
+* ```<allowedCultures><li>Corunan</li></allowedCultures>``` what culture the faction uses disallowedMemes, disallowedPrecepts, structureMemeWeights and so on, to fine tune what ideo things NPC factions can spawn with
+* ```<pawnNameMaker>NamerPersonTribal</pawnNameMaker>``` doest not exist anymore. name gen is based on culture
+* ```<maxConfigurableAtWorldCreation>9999</maxConfigurableAtWorldCreation>``` & ```<configurationListOrderPriority>10</configurationListOrderPriority>```
 
 # Pawnkind Stuff
 
-* <initialWillRange>0~1</initialWillRange> and <initialResistanceRange>10~17</initialResistanceRange> these are for recruiting/ideo conversion difficulties
+* ```<initialWillRange>0~1</initialWillRange>``` and ```<initialResistanceRange>10~17</initialResistanceRange>``` these are for recruiting/ideo conversion difficulties
 * ideology specific pawnkinds, like loggers, hunters, pilgrims and so on are optional
