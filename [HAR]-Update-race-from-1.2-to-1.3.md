@@ -23,7 +23,7 @@
 * ```<pawnNameMaker>NamerPersonTribal</pawnNameMaker>``` doest not exist anymore. name gen is based on culture
 * ```<maxConfigurableAtWorldCreation>9999</maxConfigurableAtWorldCreation>``` & ```<configurationListOrderPriority>10</configurationListOrderPriority>```
 * 
-```		<raidLootValueFromPointsCurve>
+```<raidLootValueFromPointsCurve>
 			<points>
 				<li>(35,     15)</li>
 				<li>(100,   130)</li>
@@ -31,7 +31,8 @@
 				<li>(2000,  880)</li>
 				<li>(4000, 1100)</li>
 			</points>
-		</raidLootValueFromPointsCurve>``` must be defined. It's possible to inherit from FactionBase.
+		</raidLootValueFromPointsCurve>
+``` must be defined. It's possible to inherit from FactionBase.
 
 # Pawnkind Stuff
 
