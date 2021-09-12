@@ -18,7 +18,7 @@
 * Tongue has been added. Think of it if you have a custom body definition for your race.
 # Faction Def stuff:
 
-* startingGoodwill, naturalColonyGoodwill, goodwillDailyGain and goodwillDailyFall, hairTags do not exist anymore. These are added by the ideo/culture, or manually per faction
+* `<startingGoodwill>`, `<naturalColonyGoodwill>`, `<goodwillDailyGain>` and `<goodwillDailyFall>`, `<hairTags>` do not exist anymore. These are added by the ideo/culture, or manually per faction
 * ```<allowedCultures><li>Corunan</li></allowedCultures>``` what culture the faction uses disallowedMemes, disallowedPrecepts, structureMemeWeights and so on, to fine tune what ideo things NPC factions can spawn with
 * ```<pawnNameMaker>NamerPersonTribal</pawnNameMaker>``` doest not exist anymore. name gen is based on culture
 * ```<maxConfigurableAtWorldCreation>9999</maxConfigurableAtWorldCreation>``` & ```<configurationListOrderPriority>10</configurationListOrderPriority>```
