@@ -9,7 +9,7 @@
 * ```<nameGenerator>NamerPersonTribal</nameGenerator>``` does not exist anymore. the actual name is now dictated by the culture def the faction uses
 * ```<hairSettings>``` becomes ```<styleSettings>``` inside the alienRace nodes. (has options for overrides for tatoos, beards and hair. already on HAR wiki)
 * ```<defaultOffset>Head</defaultOffset>``` needs to exist in body addons. To use the old offsets, use the 'Tail' default instead
-* layerOffset of body addons have been moved to the directions
+* ```<layerOffset>``` of body addons have been moved to the directions
 * woundReplacements added to part generator. They are incredibly annoying to figure out. Check another mod for examples and suffer 
 * ```<ShootingAccuracyPawn>```, ```<MeleeHitChance>```, ```<MeleeDodgeChance>``` now start at 0 instead of 1. If you had a 1.2 value for 120%, you know have to change it to 0.2
 
