@@ -4,7 +4,7 @@
 * Using AtlasSize
 * Updating pawnkinds to 1.3
 
-# Race Def
+# AlienRace.ThingDef_AlienRace
 
 * ```<nameGenerator>NamerPersonTribal</nameGenerator>``` does not exist anymore. the actual name is now dictated by the culture def the faction uses
 * ```<hairSettings>``` becomes ```<styleSettings>``` inside the alienRace nodes. (has options for overrides for tatoos, beards and hair. already on HAR wiki)
@@ -13,11 +13,11 @@
 * woundReplacements added to part generator. They are incredibly annoying to figure out. Check another mod for examples and suffer 
 * ```<ShootingAccuracyPawn>```, ```<MeleeHitChance>```, ```<MeleeDodgeChance>``` now start at 0 instead of 1. If you had a 1.2 value for 120%, you know have to change it to 0.2
 
-# Body Def
+# BodyDef
 
 * ```<woundAnchorTag>LeftEye</woundAnchorTag>``` wound anchors need to be added to eyes, so the game knows when to draw the eye "body addons"
 * Tongue has been added. Think of it if you have a custom body definition for your race.
-# Faction Def stuff:
+# FactionDef:
 
 * `<startingGoodwill>`, `<naturalColonyGoodwill>`, `<goodwillDailyGain>` and `<goodwillDailyFall>`, `<hairTags>` do not exist anymore. These are added by the ideo/culture, or manually per faction
 * ```<allowedCultures><li>Corunan</li></allowedCultures>``` what culture the faction uses disallowedMemes, disallowedPrecepts, structureMemeWeights and so on, to fine tune what ideo things NPC factions can spawn with
@@ -36,7 +36,7 @@
 </raidLootValueFromPointsCurve>
 ```
 
-# Pawnkind
+# PawnkindDef
 
 * ```<initialWillRange>0~1</initialWillRange>``` and ```<initialResistanceRange>10~17</initialResistanceRange>``` these are for recruiting/ideo conversion difficulties
 * ideology specific pawnkinds, like loggers, hunters, pilgrims and so on are optional
