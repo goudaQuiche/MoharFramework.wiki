@@ -17,7 +17,8 @@
 
 * ```<woundAnchorTag>LeftEye</woundAnchorTag>``` wound anchors need to be added to eyes, so the game knows when to draw the eye "body addons"
 * Tongue has been added. Think of it if you have a custom body definition for your race.
-# FactionDef:
+
+# FactionDef
 
 * `<startingGoodwill>`, `<naturalColonyGoodwill>`, `<goodwillDailyGain>` and `<goodwillDailyFall>`, `<hairTags>` do not exist anymore. These are added by the ideo/culture, or manually per faction
 * ```<allowedCultures><li>Corunan</li></allowedCultures>``` what culture the faction uses disallowedMemes, disallowedPrecepts, structureMemeWeights and so on, to fine tune what ideo things NPC factions can spawn with
