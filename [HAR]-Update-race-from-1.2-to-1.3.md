@@ -36,7 +36,7 @@
 </raidLootValueFromPointsCurve>
 ```
 
-# PawnkindDef
+# PawnKindDef 
 
 * ```<initialWillRange>0~1</initialWillRange>``` and ```<initialResistanceRange>10~17</initialResistanceRange>``` these are for recruiting/ideo conversion difficulties
 * ideology specific pawnkinds, like loggers, hunters, pilgrims and so on are optional
