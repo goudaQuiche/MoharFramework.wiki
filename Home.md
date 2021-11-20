@@ -6,7 +6,7 @@ This mod provides assemblies to create hediffcomp and comp that will give new be
 Some features are undocumented.
 
 
-Some useful links: https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/useful%20links.txt
+Some useful links: https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/UnrelatedData/useful%20links.txt
 
 Backstory template: https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/BackstoryDefs/Backstories_Template.xml
 
