@@ -25,6 +25,7 @@
 * ```<pawnNameMaker>NamerPersonTribal</pawnNameMaker>``` doest not exist anymore. name gen is based on culture
 * ```<maxConfigurableAtWorldCreation>9999</maxConfigurableAtWorldCreation>``` & ```<configurationListOrderPriority>10</configurationListOrderPriority>```
 * `<raidLootValueFromPointsCurve>` must be defined. It's possible to inherit from FactionBase instead.
+`<FactionDef ParentName="FactionBase">`
 ```
 <raidLootValueFromPointsCurve>
 			<points>
