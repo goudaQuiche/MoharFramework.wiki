@@ -10,4 +10,4 @@ Some useful links: https://github.com/goudaQuiche/MoHARHediffsExamples/blob/mast
 
 Backstory template: https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/BackstoryDefs/Backstories_Template.xml
 
-HAR race template by Abraxas: https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/ThingDefs_Races/HAR_Template.xml.dis
+HAR race template by Abraxas: https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/1.3/Defs/ThingDefs_Races/HAR_Template.xml.dis
