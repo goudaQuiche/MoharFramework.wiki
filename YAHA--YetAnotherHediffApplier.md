@@ -1,7 +1,8 @@
 Allows to apply hediffs on a pawn if conditions are met. Conditions are defined and built with UBET.
 
 # Examples
-`	<HediffDef ParentName="HiddenHediffBase">
+`
+<HediffDef ParentName="HiddenHediffBase">
 		<defName>YAHA_DraftedTriggered</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 
