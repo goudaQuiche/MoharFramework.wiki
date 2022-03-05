@@ -1,7 +1,7 @@
 Allows to apply hediffs on a pawn if conditions are met. Conditions are defined and built with UBET.
 
 # Examples
-`
+```
 <HediffDef ParentName="HiddenHediffBase">
 		<defName>YAHA_DraftedTriggered</defName>
 		<hediffClass>HediffWithComps</hediffClass>
@@ -43,5 +43,6 @@ Allows to apply hediffs on a pawn if conditions are met. Conditions are defined 
 				<debug>true</debug>
 			</li>
 		</comps>
-	</HediffDef>`
+	</HediffDef>
+```
 [more examples](https://github.com/goudaQuiche/MoHARHediffsExamples/tree/master/1.3/Defs/Hediffs/Yaha)
