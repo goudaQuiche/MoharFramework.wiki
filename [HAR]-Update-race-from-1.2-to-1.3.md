@@ -12,7 +12,7 @@
 * ```<layerOffset>``` of body addons have been moved to the directions
 * woundReplacements added to part generator. They are incredibly annoying to figure out. Check another mod for examples and suffer 
 * ```<ShootingAccuracyPawn>```, ```<MeleeHitChance>```, ```<MeleeDodgeChance>``` now start at 0 instead of 1. If you had a 1.2 value for 120%, you need to change it to 0.2 to get the same results as before
-# ```<RoyalFavorValue>3</RoyalFavorValue>``` in ```<statBases>```
+* ```<RoyalFavorValue>3</RoyalFavorValue>``` in ```<statBases>```
 
 
 # BodyDef
